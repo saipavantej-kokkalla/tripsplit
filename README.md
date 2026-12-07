@@ -2,7 +2,7 @@
 
 A real-time, multi-user web application built for the **GDG IIT Patna** hackathon that lets travel groups plan multi-stop routes with mixed transport modes, track shared expenses with late-joiner/early-leaver protection, and generate minimal end-of-trip settlements.
 
-**Live Demo:** *(Will be updated with Vercel URL in Step 4)*
+**Live Demo:** *https://tripsplit-eta-roan.vercel.app*
 
 ---
 
